@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TS PRODUCTION — Sourcing &amp; Fabrication Textile</title>
+  <meta name="description" content="TS PRODUCTION est spécialisée dans le sourcing et la fabrication textile. Un service complet de la création à la livraison : vêtements Homme, Femme et Enfant." />
+  <link rel="icon" type="image/png" href="assets/logo-ts.png" />
+
+  <!-- Google Fonts: Archivo (wide editorial headings) & Manrope (refined French body typography) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle editorial grain overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       HEADER / NAVIGATION (strictly Page 1 nav items + TS logo)
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <nav class="primary-nav" aria-label="Navigation principale">
+        <a href="#presentation" class="nav-link" data-section="presentation">PRÉSENTATION</a>
+        <a href="#savoir-faire" class="nav-link" data-section="savoir-faire">SAVOIR-FAIRE</a>
+        <a href="#specialites" class="nav-link" data-section="specialites">SPÉCIALITÉS</a>
+        <a href="#engagements" class="nav-link" data-section="engagements">ENGAGEMENTS</a>
+        <a href="#contacts" class="nav-link" data-section="contacts">CONTACTS</a>
+      </nav>
+
+      <a href="#accueil" class="brand-logo" aria-label="TS PRODUCTION — Retour en haut">
+        <img src="assets/logo-ts.png" alt="TS PRODUCTION" width="125" height="114" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Hairline rule with dynamic scroll progress -->
+    <div class="header-rule" aria-hidden="true">
+      <span class="header-progress" id="scrollProgress"></span>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Navigation mobile">
+      <a href="#presentation" class="mobile-nav-link">PRÉSENTATION</a>
+      <a href="#savoir-faire" class="mobile-nav-link">SAVOIR-FAIRE</a>
+      <a href="#specialites" class="mobile-nav-link">SPÉCIALITÉS</a>
+      <a href="#engagements" class="mobile-nav-link">ENGAGEMENTS</a>
+      <a href="#contacts" class="mobile-nav-link">CONTACTS</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- =========================================================
+         HERO (Page 1)
+         ========================================================= -->
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-media">
+          <div class="media-frame hero-frame" data-tilt="subtle">
+            <div class="media-offset" aria-hidden="true"></div>
+            <div class="media-aperture reveal-curtain">
+              <img
+                src="assets/photos/hero-swatches.webp"
+                alt="Échantillons textiles, nuancier de couleurs et matières sélectionnées"
+                width="500"
+                height="333"
+                class="media-img parallax-img"
+                data-parallax="0.08"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner">UN SERVICE COMPLET</span></span>
+            <span class="line-mask"><span class="line-inner delay-1">DE LA CRÉATION</span></span>
+            <span class="line-mask"><span class="line-inner delay-2">À LA LIVRAISON</span></span>
+          </h1>
+
+          <a href="#presentation" class="hero-scroll-cue" aria-label="Découvrir TS PRODUCTION">
+            <span class="cue-line" aria-hidden="true"></span>
+            <svg class="cue-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M7 1V13M7 13L1.5 7.5M7 13L12.5 7.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PRÉSENTATION (Page 2)
+         ========================================================= -->
+    <section class="section section-paper" id="presentation">
+      <div class="container">
+        <div class="section-head reveal-line">
+          <h2 class="section-label">PRÉSENTATION</h2>
+          <span class="section-index" aria-hidden="true">01</span>
+        </div>
+
+        <div class="presentation-grid">
+          <div class="presentation-media">
+            <div class="media-frame portrait-frame">
+              <div class="media-aperture reveal-curtain">
+                <img
+                  src="assets/photos/presentation-atelier.webp"
+                  alt="Atelier de modélisme textile, table de patronage et pièces en cours de développement"
+                  width="400"
+                  height="600"
+                  loading="lazy"
+                  class="media-img parallax-img"
+                  data-parallax="0.06"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="presentation-body">
+            <h3 class="editorial-subtitle reveal-up">UNE ÉQUIPE EXPÉRIMENTÉE</h3>
+
+            <div class="prose-stack">
+              <p class="reveal-up delay-1">
+                <strong>TS PRODUCTION</strong> est spécialisée dans le sourcing et la fabrication textile.
+              </p>
+              <p class="reveal-up delay-2">
+                Depuis plus de 20 ans, nous vous accompagnons dans la conception, le développement et la fabrication de vêtements Homme, Femme et Enfant.
+              </p>
+              <p class="reveal-up delay-3">
+                Des millions de pièces produites chaque saison grâce à un réseau industriel performant et une expertise complète du design, de la production et de la logistique.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Key Figures / Pillars -->
+        <div class="pillars-grid reveal-stagger" aria-label="Chiffres clés">
+          <div class="pillar-item">
+            <div class="pillar-value">
+              <span class="count-num" data-target="20">20</span>
+              <span class="pillar-unit">ans</span>
+            </div>
+            <p class="pillar-caption">d’expérience</p>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-value">
+              <span class="count-num" data-target="5">5</span>
+              <span class="pillar-unit">sites</span>
+            </div>
+            <p class="pillar-caption">de production</p>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-value">
+              <span class="count-num" data-target="3">3</span>
+              <span class="pillar-unit">pays</span>
+            </div>
+            <p class="pillar-caption">Chine - Bangladesh<br />Pakistan</p>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-value pillar-value-text">Des intervenants</div>
+            <p class="pillar-caption">dans chaque pays</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SAVOIR-FAIRE (Pages 3 & 4)
+         ========================================================= -->
+    <section class="section section-stone" id="savoir-faire">
+      <div class="container">
+        <div class="section-head reveal-line">
+          <h2 class="section-label">SAVOIR-FAIRE</h2>
+          <span class="section-index" aria-hidden="true">02</span>
+        </div>
+
+        <!-- Page 3: 3-column expertise -->
+        <div class="expertise-grid reveal-stagger">
+          <article class="expertise-col">
+            <span class="col-rule" aria-hidden="true"></span>
+            <h3 class="spaced-heading">STYLISME &amp;<br />CONCEPTION</h3>
+            <p class="col-text">
+              Nos stylistes et modélistes conçoivent vos collections en adaptant votre ADN aux tendances du marché.
+            </p>
+          </article>
+
+          <article class="expertise-col">
+            <span class="col-rule" aria-hidden="true"></span>
+            <h3 class="spaced-heading">SOURCING</h3>
+            <p class="col-text">
+              Des usines partenaires avec lesquelles nous travaillons depuis 20 ans en Chine, au Bangladesh et au Pakistan, disposant d’outils de production intégrés et performants.
+            </p>
+          </article>
+
+          <article class="expertise-col">
+            <span class="col-rule" aria-hidden="true"></span>
+            <h3 class="spaced-heading">DÉVELOPPEMENT<br />PRODUIT</h3>
+            <p class="col-text">
+              Nous réalisons l’ensemble des dossiers techniques et contrôlons toutes les étapes de production.
+            </p>
+          </article>
+        </div>
+
+        <!-- Panoramic banner from Page 3 (native 1125x750) -->
+        <div class="panorama-wrap reveal-curtain">
+          <img
+            src="assets/photos/savoir-faire-patterns.webp"
+            alt="Portant de patronages en papier kraft, buste de couture et prototypes textiles"
+            width="1125"
+            height="750"
+            loading="lazy"
+            class="panorama-img parallax-img"
+            data-parallax="0.1"
+          />
+        </div>
+
+        <p class="tagline-strip reveal-up">
+          <span>Réactivité et flexibilité</span>
+          <i class="tagline-sep" aria-hidden="true"></i>
+          <span>Qualité et conformité</span>
+          <i class="tagline-sep" aria-hidden="true"></i>
+          <span>Innovation textile</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Page 4: Continuation of SAVOIR-FAIRE -->
+    <section class="section section-paper savoir-faire-part2" aria-label="Production, Qualité et Logistique">
+      <div class="container">
+        <div class="part2-grid">
+          <div class="part2-media">
+            <div class="media-frame portrait-frame sticky-media">
+              <div class="media-aperture reveal-curtain">
+                <img
+                  src="assets/photos/savoir-faire-spools.webp"
+                  alt="Cônes de fil à coudre blancs et bobines rouges sur machine industrielle"
+                  width="400"
+                  height="600"
+                  loading="lazy"
+                  class="media-img parallax-img"
+                  data-parallax="0.06"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="part2-list reveal-stagger">
+            <article class="pillar-row">
+              <span class="row-index" aria-hidden="true">01</span>
+              <div class="row-content">
+                <h3 class="spaced-heading">PRODUCTION</h3>
+                <p>
+                  Chaque produit fait l’objet d’un suivi technique précis afin d’assurer une qualité optimale avant lancement en production.
+                </p>
+                <p>
+                  Nos usines partenaires disposent d’outils de production intégrés et performants.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-row">
+              <span class="row-index" aria-hidden="true">02</span>
+              <div class="row-content">
+                <h3 class="spaced-heading">QUALITÉ</h3>
+                <p>
+                  Le contrôle qualité est primordial durant l’ensemble du processus.
+                </p>
+                <p>
+                  Tous nos partenaires sont dotés d’équipes qualité sur sites et travaillent avec tous les prestataires mandatés à votre demande.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-row">
+              <span class="row-index" aria-hidden="true">03</span>
+              <div class="row-content">
+                <h3 class="spaced-heading">LOGISTIQUE</h3>
+                <p>
+                  Nous vous garantissons la qualité et la conformité de vos délais de livraison.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="tagline-strip reveal-up">
+          <span>Innovation textile</span>
+          <i class="tagline-sep" aria-hidden="true"></i>
+          <span>Suivi personnalisé</span>
+          <i class="tagline-sep" aria-hidden="true"></i>
+          <span>Production responsable</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SPÉCIALITÉS (Page 5 — High-contrast charcoal gallery band)
+         ========================================================= -->
+    <section class="section section-charcoal" id="specialites">
+      <div class="container">
+        <div class="section-head section-head-light reveal-line">
+          <h2 class="section-label">SPÉCIALITÉS</h2>
+          <span class="section-index" aria-hidden="true">03</span>
+        </div>
+
+        <div class="specialites-grid">
+          <ul class="spec-list spec-left reveal-stagger" aria-label="Spécialités sport et bain">
+            <li class="spec-item" tabindex="0">SWIMWEAR</li>
+            <li class="spec-item" tabindex="0">BEACHWEAR</li>
+            <li class="spec-item" tabindex="0">SPORTS D’EAU</li>
+            <li class="spec-item" tabindex="0">FITNESS</li>
+            <li class="spec-item" tabindex="0">TRAINING</li>
+            <li class="spec-item" tabindex="0">FOOTBALL</li>
+            <li class="spec-item" tabindex="0">TENNIS/ PADEL</li>
+            <li class="spec-item" tabindex="0">DANSE</li>
+            <li class="spec-item" tabindex="0">YOGA</li>
+          </ul>
+
+          <div class="specialites-media">
+            <div class="silhouette-frame" data-tilt="subtle">
+              <div class="media-aperture reveal-curtain">
+                <img
+                  src="assets/photos/specialites-silhouette.webp"
+                  alt="Silhouette monochrome d'un sportif en mouvement"
+                  width="522"
+                  height="927"
+                  loading="lazy"
+                  class="silhouette-img parallax-img"
+                  data-parallax="0.06"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="spec-right">
+            <ul class="spec-list reveal-stagger" aria-label="Spécialités prêt-à-porter et sous-vêtements">
+              <li class="spec-item" tabindex="0">SPORTSWEAR</li>
+              <li class="spec-item" tabindex="0">OUTERWEAR</li>
+              <li class="spec-item" tabindex="0">LOUNGEWEAR</li>
+              <li class="spec-item" tabindex="0">UNDERWEAR</li>
+            </ul>
+
+            <span class="spec-divider" aria-hidden="true"></span>
+
+            <ul class="spec-list reveal-stagger" aria-label="Spécialités linge de maison">
+              <li class="spec-item" tabindex="0">LINGE DE MAISON</li>
+              <li class="spec-item" tabindex="0">SERVIETTES DE BAIN</li>
+              <li class="spec-item" tabindex="0">DRAPS DE LIT</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ENGAGEMENTS (Page 6)
+         ========================================================= -->
+    <section class="section section-paper" id="engagements">
+      <div class="container">
+        <div class="section-head reveal-line">
+          <h2 class="section-label">ENGAGEMENTS</h2>
+          <span class="section-index" aria-hidden="true">04</span>
+        </div>
+
+        <p class="section-kicker reveal-up">UNE PRODUCTION RESPONSABLE</p>
+
+        <div class="traceability-block reveal-up">
+          <h3 class="spaced-heading">TRAÇABILITÉ</h3>
+          <p class="traceability-text">
+            Toutes les unités de production sont certifiées <strong>ICS</strong> et engagées dans des programmes sociaux et environnementaux.
+          </p>
+        </div>
+
+        <!-- 12 Original Certification & Audit Logos -->
+        <div class="certs-grid reveal-stagger" aria-label="Certifications et audits">
+          <div class="cert-card" title="OEKO-TEX®">
+            <img src="assets/certs/oeko-tex.png" alt="OEKO-TEX®" width="126" height="126" loading="lazy" />
+          </div>
+          <div class="cert-card" title="GOTS — Global Organic Textile Standard">
+            <img src="assets/certs/gots.png" alt="GOTS — Global Organic Textile Standard" width="126" height="126" loading="lazy" />
+          </div>
+          <div class="cert-card" title="WRAP — Worldwide Responsible Accredited Production">
+            <img src="assets/certs/wrap.png" alt="WRAP — Worldwide Responsible Accredited Production" width="134" height="125" loading="lazy" />
+          </div>
+          <div class="cert-card" title="BSCI — Business Social Compliance Initiative">
+            <img src="assets/certs/bsci.png" alt="BSCI — Business Social Compliance Initiative" width="126" height="125" loading="lazy" />
+          </div>
+          <div class="cert-card" title="Higg Index">
+            <img src="assets/certs/higg-index.png" alt="Higg Index" width="138" height="74" loading="lazy" />
+          </div>
+          <div class="cert-card" title="Better Cotton">
+            <img src="assets/certs/better-cotton.png" alt="Better Cotton" width="153" height="74" loading="lazy" />
+          </div>
+          <div class="cert-card" title="Global Recycled Standard">
+            <img src="assets/certs/grs.png" alt="Global Recycled Standard" width="145" height="74" loading="lazy" />
+          </div>
+          <div class="cert-card" title="BCI — Better Cotton Initiative">
+            <img src="assets/certs/bci.png" alt="BCI — Better Cotton Initiative" width="202" height="74" loading="lazy" />
+          </div>
+          <div class="cert-card" title="LRQA">
+            <img src="assets/certs/lrqa.png" alt="LRQA" width="170" height="64" loading="lazy" />
+          </div>
+          <div class="cert-card" title="Intertek — Total Quality. Assured.">
+            <img src="assets/certs/intertek.png" alt="Intertek — Total Quality. Assured." width="163" height="64" loading="lazy" />
+          </div>
+          <div class="cert-card" title="SMETA">
+            <img src="assets/certs/smeta.png" alt="SMETA" width="176" height="64" loading="lazy" />
+          </div>
+          <div class="cert-card" title="amfori — Trade with purpose">
+            <img src="assets/certs/amfori.png" alt="amfori — Trade with purpose" width="139" height="51" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="engagements-taglines reveal-up">
+          <p class="tagline-strip compact">
+            <span>Respect des normes internationales</span>
+            <i class="tagline-sep" aria-hidden="true"></i>
+            <span>Développement de matières durables</span>
+            <i class="tagline-sep" aria-hidden="true"></i>
+            <span>Transparence des productions.</span>
+          </p>
+          <p class="tagline-strip compact">
+            <span>Qualité et conformité</span>
+            <i class="tagline-sep" aria-hidden="true"></i>
+            <span>Innovation textile</span>
+            <i class="tagline-sep" aria-hidden="true"></i>
+            <span>Production responsable</span>
+          </p>
+        </div>
+
+        <blockquote class="engagement-statement reveal-up">
+          Nous plaçons la responsabilité sociale au cœur de nos engagements.
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROCESS (Page 7 — Interactive orbital diagram)
+         ========================================================= -->
+    <section class="section section-stone" id="process">
+      <div class="container">
+        <div class="section-head reveal-line">
+          <h2 class="section-label">PROCESS</h2>
+          <span class="section-index" aria-hidden="true">05</span>
+        </div>
+
+        <p class="section-kicker reveal-up">DE LA CRÉATION À LA LIVRAISON</p>
+
+        <!-- Interactive Orbital Cycle (Desktop & Tablet) -->
+        <div class="orbit-stage reveal-up" id="orbitStage" aria-label="Cycle de production TS PRODUCTION">
+          <svg class="orbit-svg" viewBox="0 0 760 760" fill="none" aria-hidden="true">
+            <defs>
+              <marker id="arrowHead" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 8 5 L 1 8.5" stroke="#8C867C" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+              </marker>
+              <marker id="arrowHeadActive" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 8 5 L 1 8.5" stroke="#CF2516" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+              </marker>
+            </defs>
+
+            <!-- Subtle guide ring -->
+            <circle cx="380" cy="380" r="245" stroke="rgba(31,31,29,0.08)" stroke-width="1" stroke-dasharray="4 7" />
+
+            <!-- Animated flow ring -->
+            <circle class="orbit-flow" cx="380" cy="380" r="245" stroke="rgba(207,37,22,0.28)" stroke-width="1.2" stroke-dasharray="28 1510" stroke-linecap="round" />
+          </svg>
+
+          <!-- Clean exact arcs computed dynamically via JS for mathematical perfection -->
+          <svg class="orbit-svg-arcs" id="orbitArcsSvg" viewBox="0 0 760 760" fill="none" aria-hidden="true"></svg>
+
+          <!-- Center TS PRODUCTION Medallion -->
+          <div class="orbit-center">
+            <img src="assets/logo-ts.png" alt="TS PRODUCTION" width="125" height="114" />
+          </div>
+
+          <!-- 6 Exact Process Steps (angles match Page 7 exactly; concentric with SVG r=245 / 760 = 32.24%) -->
+          <button type="button" class="orbit-node is-active" data-step="0" style="left: 22.08%; top: 66.12%;" aria-pressed="true">
+            <span class="node-disc">
+              <img src="assets/process/creation.png" alt="Création" width="170" height="143" loading="lazy" />
+            </span>
+            <span class="node-label">Création</span>
+          </button>
+
+          <button type="button" class="orbit-node" data-step="1" style="left: 22.08%; top: 33.88%;" aria-pressed="false">
+            <span class="node-disc">
+              <img src="assets/process/sourcing.png" alt="Sourcing" width="153" height="156" loading="lazy" />
+            </span>
+            <span class="node-label">Sourcing</span>
+          </button>
+
+          <button type="button" class="orbit-node" data-step="2" style="left: 50%; top: 17.76%;" aria-pressed="false">
+            <span class="node-disc">
+              <img src="assets/process/production.png" alt="Production" width="167" height="144" loading="lazy" />
+            </span>
+            <span class="node-label">Production</span>
+          </button>
+
+          <button type="button" class="orbit-node" data-step="3" style="left: 77.92%; top: 33.88%;" aria-pressed="false">
+            <span class="node-disc">
+              <img src="assets/process/controle.png" alt="Contrôle" width="151" height="124" loading="lazy" />
+            </span>
+            <span class="node-label">Contrôle</span>
+          </button>
+
+          <button type="button" class="orbit-node" data-step="4" style="left: 77.92%; top: 66.12%;" aria-pressed="false">
+            <span class="node-disc">
+              <img src="assets/process/livraison.png" alt="Livraison" width="138" height="108" loading="lazy" />
+            </span>
+            <span class="node-label">Livraison</span>
+          </button>
+
+          <button type="button" class="orbit-node" data-step="5" style="left: 50%; top: 82.24%;" aria-pressed="false">
+            <span class="node-disc">
+              <img src="assets/process/qualite.png" alt="Qualité et conformité" width="134" height="147" loading="lazy" />
+            </span>
+            <span class="node-label">Qualité et conformité</span>
+          </button>
+        </div>
+
+        <!-- Synchronized minimal step sequence indicator (strictly the 6 provided step names) -->
+        <div class="process-steps-bar" role="tablist" aria-label="Étapes du processus">
+          <button type="button" class="step-tab is-active" data-step="0" role="tab" aria-selected="true">
+            <span class="tab-num">01</span>
+            <span>Création</span>
+          </button>
+          <button type="button" class="step-tab" data-step="1" role="tab" aria-selected="false">
+            <span class="tab-num">02</span>
+            <span>Sourcing</span>
+          </button>
+          <button type="button" class="step-tab" data-step="2" role="tab" aria-selected="false">
+            <span class="tab-num">03</span>
+            <span>Production</span>
+          </button>
+          <button type="button" class="step-tab" data-step="3" role="tab" aria-selected="false">
+            <span class="tab-num">04</span>
+            <span>Contrôle</span>
+          </button>
+          <button type="button" class="step-tab" data-step="4" role="tab" aria-selected="false">
+            <span class="tab-num">05</span>
+            <span>Livraison</span>
+          </button>
+          <button type="button" class="step-tab" data-step="5" role="tab" aria-selected="false">
+            <span class="tab-num">06</span>
+            <span>Qualité et conformité</span>
+          </button>
+        </div>
+
+        <!-- Mobile linear vertical flow (shown only on <= 760px) -->
+        <div class="process-mobile" aria-label="Étapes du processus">
+          <div class="mobile-center-logo">
+            <img src="assets/logo-ts.png" alt="TS PRODUCTION" width="125" height="114" />
+          </div>
+          <ol class="mobile-steps-list">
+            <li>
+              <span class="m-step-disc"><img src="assets/process/creation.png" alt="Création" /></span>
+              <span class="m-step-meta"><small>01</small><strong>Création</strong></span>
+            </li>
+            <li>
+              <span class="m-step-disc"><img src="assets/process/sourcing.png" alt="Sourcing" /></span>
+              <span class="m-step-meta"><small>02</small><strong>Sourcing</strong></span>
+            </li>
+            <li>
+              <span class="m-step-disc"><img src="assets/process/production.png" alt="Production" /></span>
+              <span class="m-step-meta"><small>03</small><strong>Production</strong></span>
+            </li>
+            <li>
+              <span class="m-step-disc"><img src="assets/process/controle.png" alt="Contrôle" /></span>
+              <span class="m-step-meta"><small>04</small><strong>Contrôle</strong></span>
+            </li>
+            <li>
+              <span class="m-step-disc"><img src="assets/process/livraison.png" alt="Livraison" /></span>
+              <span class="m-step-meta"><small>05</small><strong>Livraison</strong></span>
+            </li>
+            <li>
+              <span class="m-step-disc"><img src="assets/process/qualite.png" alt="Qualité et conformité" /></span>
+              <span class="m-step-meta"><small>06</small><strong>Qualité et conformité</strong></span>
+            </li>
+          </ol>
+        </div>
+
+        <p class="process-closing reveal-up">
+          Nous agissons à chaque étape de la réalisation de vos collections.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACTS (Page 8)
+         ========================================================= -->
+    <section class="section section-paper section-contacts" id="contacts">
+      <div class="container">
+        <div class="section-head reveal-line">
+          <h2 class="section-label">CONTACTS</h2>
+          <span class="section-index" aria-hidden="true">06</span>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-info reveal-stagger">
+            <p class="contact-name">Dov Tobaly</p>
+
+            <div class="contact-field">
+              <span class="contact-label">E-MAIL</span>
+              <div class="contact-value-row">
+                <a href="mailto:dov.tobaly@tsdistribution.eu" class="contact-link">
+                  dov.tobaly@tsdistribution.eu
+                </a>
+                <button type="button" class="copy-btn" data-copy="dov.tobaly@tsdistribution.eu" aria-label="Copier l'adresse e-mail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <span class="copy-feedback">Copié</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-field">
+              <span class="contact-label">TÉLÉPHONE</span>
+              <div class="contact-value-row">
+                <a href="tel:+33609629090" class="contact-link">
+                  +33 6 09 62 90 90
+                </a>
+                <button type="button" class="copy-btn" data-copy="+33 6 09 62 90 90" aria-label="Copier le numéro de téléphone">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <span class="copy-feedback">Copié</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contacts-media">
+            <div class="media-frame portrait-frame contact-frame">
+              <div class="media-offset right" aria-hidden="true"></div>
+              <div class="media-aperture reveal-curtain">
+                <img
+                  src="assets/photos/contacts-textiles.webp"
+                  alt="Empilement d'échantillons de tissus tissés et maillés"
+                  width="450"
+                  height="675"
+                  loading="lazy"
+                  class="media-img parallax-img"
+                  data-parallax="0.06"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER (Strictly minimal, only provided brand & links)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#accueil" class="footer-logo" aria-label="TS PRODUCTION">
+        <img src="assets/logo-ts.png" alt="TS PRODUCTION" width="125" height="114" loading="lazy" />
+      </a>
+
+      <nav class="footer-nav" aria-label="Navigation de pied de page">
+        <a href="#presentation">PRÉSENTATION</a>
+        <a href="#savoir-faire">SAVOIR-FAIRE</a>
+        <a href="#specialites">SPÉCIALITÉS</a>
+        <a href="#engagements">ENGAGEMENTS</a>
+        <a href="#contacts">CONTACTS</a>
+      </nav>
+
+      <a href="#accueil" class="back-top" aria-label="Remonter en haut de la page">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 14V2M8 2L2.5 7.5M8 2L13.5 7.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="square" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
