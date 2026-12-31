@@ -281,7 +281,6 @@
   const orbitArcsSvg = document.getElementById('orbitArcsSvg');
   const orbitStage = document.getElementById('orbitStage');
   const orbitNodes = Array.from(document.querySelectorAll('.orbit-node'));
-  const stepTabs = Array.from(document.querySelectorAll('.step-tab'));
 
   // Build exact clockwise SVG curved arrow arcs between adjacent node positions
   const cx = 380;
@@ -334,12 +333,6 @@
       node.setAttribute('aria-pressed', String(isActive));
     });
 
-    stepTabs.forEach((tab) => {
-      const isActive = Number(tab.dataset.step) === activeStep;
-      tab.classList.toggle('is-active', isActive);
-      tab.setAttribute('aria-selected', String(isActive));
-    });
-
     arcPaths.forEach((path, i) => {
       const isActive = i === activeStep;
       path.classList.toggle('is-active', isActive);
@@ -367,7 +360,7 @@
   setProcessStep(0);
   startCycle();
 
-  [...orbitNodes, ...stepTabs].forEach((el) => {
+  orbitNodes.forEach((el) => {
     const step = Number(el.dataset.step);
     el.addEventListener('click', () => {
       setProcessStep(step);
